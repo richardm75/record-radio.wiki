@@ -43,7 +43,7 @@ The playlist file for HLS/DASH almost always has the suffix .m3u8. A file with t
 
 See [Wikipedia: M3U and M3U8](https://en.wikipedia.org/wiki/M3U) for more details.
 
-### Stream URLS
+## Stream URLS
 
 A URL has the form,
 
@@ -60,7 +60,7 @@ Examples of streaming URLs are,
 - KSDS (direct): <http://listen.jazz88.org/ksds.mp3>
 - BBC World Service (HLS): <http://as-hls-ww-live.akamaized.net/pool_904/live/ww/bbc_world_service/bbc_world_service.isml/bbc_world_service-audio=96000.norewind.m3u8>
 
-### Example playlists
+## Example playlists
 
 First, examples of m3u/pls style playlists. In each the embedded direct URL is obvious.
 
