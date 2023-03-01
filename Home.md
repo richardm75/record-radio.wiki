@@ -4,6 +4,7 @@ Tip: if you are already familiar with the principles behind internet radio strea
 
 * [About Internet Radio Streaming](https://github.com/richardm75/record-radio/wiki/About-Internet-Radio-Streaming)
 * [Stream Players](https://github.com/richardm75/record-radio/wiki/Stream-Players)
+* [ffmpeg and audio streaming](https://github.com/richardm75/record-radio/wiki/ffmpeg-and-audio-streaming)
 * [Discovering stream URLs](https://github.com/richardm75/record-radio/wiki/Discovering-Stream-URLs)
 * [Protected Streams](https://github.com/richardm75/record-radio/wiki/Protected-Streams)
 
