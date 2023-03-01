@@ -1,4 +1,4 @@
-## Protected Streams
+# Protected Streams
 
 Some stations protect their streams to limit access to subscribers, or to those using a licensed player, or to those using their own app. Commercial stations are doing this increasingly frequently these days. Occasionally the methods above will show that a stream is protected and therefore not accessible.
 
@@ -10,7 +10,7 @@ What often happens is this. When you press the Play button some code will contac
 
 If you discover a URL that looks as if it might be protected, be sure to test it repeatedly, across several days, to see that it continues to work.
 
-### URL appears protected, but isn't
+## URL appears protected, but isn't
 
 Some streams look as if they are protected while in fact they are not. When the direct stream URL is inspected we see a query string that looks like "?SessionID=12345678" or "?token=abcd1234". But if we use the URL without the query string we see that it works OK. Doing this should be checked several times across a few days before accepting the stream URL and entering it into the CMS.
 
