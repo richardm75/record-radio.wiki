@@ -1,4 +1,4 @@
-## Stream Players
+# Stream Players
 
 There are many players that can play a URL, either a playlist or a direct URL. For example,
 
