@@ -1,4 +1,4 @@
-## Discovering stream URLs
+# Discovering stream URLs
 
 There are several ways to discover a stream URL. It may be a direct URL or point to a playlist, Most of the time a play-list URL will end with one of these extensions: .pls, .m3u, .mp3 or .m3u8. But it might have no extension at all or in rare cases a different one. A stream address that ends with .pls or .m3u is almost always a playlist file. Check that it works and has an acceptable encoding type.
 
@@ -10,7 +10,7 @@ After discovering a new stream URL always test it and identify its characteristi
 
 Here are several ways to discover URLs, presented in order of difficulty.
 
-### Easiest Methods
+## Easiest Methods
 
 Often we can discover URLs from the station website. But these web sites might provide a shortcut,
 
@@ -18,7 +18,14 @@ Often we can discover URLs from the station website. But these web sites might p
 - Find Stream URL for many station names worldwide: <https://streamurl.link/>
 - Find Stream for any UK Radio Station: <http://www.radiofeeds.co.uk/default.asp>
 
-#### How to determine the HLS stream URL for a BBC station
+### Look at the station web site,
+
+1. If a station web site says **"click here**", or shows an **icon** to play a stream, hover the mouse over that and look at the browser status bar. If you see a stream URL, right click and select `copy link address`. The preferred icon is one that points to either "mp3" or "Winamp" (a lightning flash). Another useful icon is "iTunes".
+2. Sometimes a web site has a help page called something like "*if you have trouble listening*" which will list the URLs or provide alternative icons/links.
+3. Sometimes a web site has a FAQ page which lists their stream URL(s).
+4. Also, in Help/FAQ look for any mention of "Internet Radios" which will require the same stream URL(s).
+
+### How to determine the HLS stream URL for a BBC station
 
 - An HLS station URL always points to a .m3u8 file
 - A full station list is available at <http://www.radiofeeds.co.uk/other.asp>
@@ -28,16 +35,9 @@ Often we can discover URLs from the station website. But these web sites might p
 - Open the saved file in Notepad. The required link is usually the last line.
 - IMPORTANT: before using the link make a necessary change: Change `audio%3d` to `audio=` (remove URL encoding)
 
-Alternatively look at the station web site,
+## More Advanced Methods
 
-1. If a station web site says **"click here**", or shows an **icon** to play a stream, hover the mouse over that and look at the browser status bar. If you see a stream URL, right click and select `copy link address`. The preferred icon is one that points to either "mp3" or "Winamp" (a lightning flash). Another useful icon is "iTunes".
-2. Sometimes a web site has a help page called something like "*if you have trouble listening*" which will list the URLs or provide alternative icons/links.
-3. Sometimes a web site has a FAQ page which lists their stream URL(s).
-4. Also, in Help/FAQ look for any mention of "Internet Radios" which will require the same stream URL(s).
-
-### More Advanced Methods
-
-#### Stations carried by TuneIn
+### Stations carried by TuneIn
 
 Many stations worldwide are carried by TuneIn. Unfortunately, as far as I know, their app does not permit us to schedule a recording in advance.
 
@@ -49,7 +49,7 @@ Example: to search for station named "KPBS", use Search.ashx,
 
 `curl -o tune.xml http://opml.radiotime.com/Search.ashx?query=KPBS`
 
-THis command provides an xml response in a text file called "tune.xml". The first `<outline>` line with attributes type="audio" and item="station" is probably the station name. But check to be sure, there will probably be other stations and shows. For example,
+This command provides an xml response in a text file called "tune.xml". The first `<outline>` line with attributes type="audio" and item="station" is probably the station name. But check to be sure, there will probably be other stations and shows. For example,
 
 `<outline type="audio" text="KPBS-FM" URL="http://opml.radiotime.com/Tune.ashx?id=s34633" bitrate="128" reliability="87" guide_id="s34633" subtext="Here &amp; Now Anytime" genre_id="g3124" formats="mp3" show_id="p211" item="station" image="http://cdn-profiles.tunein.com/s34633/images/logoq.png?t=154845" current_track="Here &amp; Now Anytime" now_playing_id="s34633" preset_id="s34633"/>`
 
@@ -62,13 +62,13 @@ In this case the result in terminal is a playlist (.m3u or similar) with one or 
 - `http://kpbs.streamguys.tv/kpbs-mp3`
 - `http://kpbs.streamguys1.com/kpbs-mp3`
 
-OR, use json and get more detail e.g. bitrate,
+Or, use json and get more detail e.g. bitrate,
 `curl "http://opml.radiotime.com/Tune.ashx?id=s34633&render=json" | jq .`
 
 Test the URL with your favorite player, e.g.
 `mplayer http://kpbs.streamguys1.com/kpbs-mp3`
 
-#### Browser Development Tools
+### Browser Development Tools
 
 Browser tools let us look at the http traffic. So go to the web site for a station and click on their player, usually something like "Listen Now". The stream URL very often appears somewhere in the http messages. These days the preferred and best approach is to use browser development tools directly. For example,
 
@@ -103,11 +103,11 @@ If that doesn't work (rare), there is another approach using the Chrome browser 
 
 Alternatively try looking at the HTML source code for the player page. (For most browsers type Ctrl+U while looking at a page.) By observation find the place where the player is set up and look for something that seems to be a stream URL.
 
-#### Wireshark
+### Wireshark
 
 The best known, full featured, heavy-duty, free, packet sniffer. Available for download on all platforms. This application is very detailed, and displays every packet. The answer *must* be in there somewhere. But it is not easy to interpret.
 
-#### Testing
+## Testing
 
 Once you have decided the stream URL(s), be sure to test in some players and compare it with what you hear from the station website. When the results correspond, the URL is good.
 
