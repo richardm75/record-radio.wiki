@@ -1,12 +1,12 @@
 # About Internet Radio Streaming
 
-The key question that this wiki sets out to answer is "how do you discover the correct stream URL for a station?"
+The key question that needs an answer for Rec-Radio is "how do you discover the correct stream URL for a station?"
 
 If you already know about streaming methods, skip the early sections and go directly to section [Discovering stream URLs](#discovering-stream-urls)
 
 ## Streaming Servers and Types
 
-For many years internet radio streams have been provided by one of two server types,
+For many years the vast majority of internet radio streams have been provided by one of two server types,
 
 - Icecast (or Limecast) <http://icecast.org/>
 - Shoutcast (Now called SHOUTcast DNAS) <http://www.shoutcast.com/BroadcastNow>
@@ -21,15 +21,15 @@ The Rec-Radio script uses ffmpeg to record streams. Luckily ffmpeg deals with bo
 
 ### Codecs
 
-The audio stream is compressed before it is transmitted from the server. Typically, either **mp3** streams or **aac(p)** streams. The terms mp3 and aac/aacp refer to the **codec** (coder/decoder) that is used to compress the stream data.
+The audio stream is compressed before it is transmitted from the server. Typically, either **mp3** streams or **aac(p)** streams. The terms mp3 and aac/aacp refer to the **codec** (coder/decoder) that is used to compress the stream data. A very few small, usually personal stations might use codecs such as ogg-vorbis, but the major broadcasters will stick with mp3 and aac. 
 
-The scripts use ffmpeg to record streams, and converts all audio into .mp3 files as it goes.
+The Rec-Radio scripts use ffmpeg to record streams and will automatically convert all audio into .mp3 files.
 
 ### Bandwidth
 
 The codec will be set by the station to provide a particular **bandwidth** on the network. Sometimes multiple streams are offered for a station, each at a different rate.
 
-Bandwidth is specified in kilobits/second, often abbreviated to kb/s or kbps. A bandwidth of 24kbps is considered low bandwidth, whereas 192kbps is high bandwidth. Most streams fall between these numbers. The bandwidth defines audio quality. A 24kbps stream is rather poor quality, more often used for speech than music. A 128kbps stream is considered adequate for most types of music. A 192kbps stream sounds excellent. A 320 kbps stream is more or less indistingushable from CD quality.
+Bandwidth is specified in kilobits/second, often abbreviated to kb/s or kbps. A bandwidth of 24kbps is considered low bandwidth, whereas 192kbps is high bandwidth. Most streams fall between these numbers. The bandwidth defines audio quality. A 24kbps stream is rather poor quality, more often used for speech than music. A 128kbps stream is considered adequate for most types of music. A 192kbps stream sounds excellent. A 320kbps stream is more or less indistinguishable from CD quality.
 
 *Note: the BBC limits rates for international listeners to 96kbps. Within the UK their rates go up to 320kbps.* Perhaps other international broadcasters take a similar approach.
 
@@ -37,9 +37,9 @@ Bandwidth is specified in kilobits/second, often abbreviated to kb/s or kbps. A 
 
 A stream URL (Universal Resource Locator) looks like any URL that we type into a browser. It might point to the location of a streaming server, and is then called a **direct URL**. Or it might point to the location of a **playlist** file.
 
-The playlist file for Icecast/Shoutcast is simply a text file that contains one or more direct URLs and optionally some descriptive fields too. You can view in any simple text editor. The playlist usually has the suffix .m3u or .pls. Stations like to use playlist files because they provide indirection. Behind the scenes the station can change their streaming server location(s), or the number of servers, by updating the playlist file and without changing the stream URL that is visible to the public. A single station might provide several streams. For example there might be separate streams for high bandwidth, low bandwidth, mp3, aac. Each will have its own playlist or direct URL. These playlist files are simple text files without any standard syntax and vary quite a bit in content. But all will contain one (or more) **direct URL** that points to the streaming server for the station.
+The playlist file for Icecast/Shoutcast is simply a text file that contains one or more direct URLs and optionally some descriptive fields too. You can view in any simple text editor. The playlist usually has the suffix .m3u or .pls. Stations like to use playlist files because they provide indirection. Behind the scenes the station can change their streaming server location(s), or the number of servers, by updating the playlist file and without changing the stream URL that is visible to the public. A single station might provide several streams. For example, there might be separate streams for high bandwidth, low bandwidth, mp3, aac. Each will have its own playlist or direct URL. These playlist files are simple text files without any standard syntax and vary quite a bit in content. But all will contain one (or more) **direct URL** that points to the streaming server for the station.
 
-The playlist file for HLS/DASH  almost always has the suffix .m3u8. A file with the M3U8 file extension is a UTF-8 Encoded Audio Playlist file. They are plain text files that can be used by both audio and video players to describe where media files are located. the HLS  method is described in RFC 8216 but the current status is "Informational".
+The playlist file for HLS/DASH almost always has the suffix .m3u8. A file with the M3U8 file extension is a UTF-8 Encoded Audio Playlist file. They are plain text files that can be used by both audio and video players to describe where media files are located. the HLS method is described in RFC 8216 but the current status is "Informational".
 
 See [Wikipedia: M3U and M3U8](https://en.wikipedia.org/wiki/M3U) for more details.
 
@@ -62,7 +62,7 @@ Examples of streaming URLs are,
 
 ### Example playlists
 
-First, examples of m3u/pls style playists. In each the embedded direct URL is obvious.
+First, examples of m3u/pls style playlists. In each the embedded direct URL is obvious.
 
 ***WGBH: WGBH.m3u***
 
