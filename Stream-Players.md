@@ -15,5 +15,5 @@ It is interesting when the player will also display information about the stream
 
 Quite a few players do not display the server type. For example VLC, an excellent application, available across all systems, which handles everything for audio and video, fails to show the server type of the streaming server.
 
-If you want to examine the details, you'll can use the curl utility (see the section below titled "Examining Stream Content").
+If you want to examine the details, you'll can use the curl utility.
 
