@@ -3,7 +3,7 @@
 The pages in this wiki are,
 
 * [About Internet Radio Streaming](https://github.com/richardm75/record-radio/wiki/About-Internet-Radio-Streaming)
-* Stream Players
+* [Stream Players](https://github.com/richardm75/record-radio/wiki/Stream-Players)
 * Discovering stream URLs
 * Protected Streams
 * rpiradio.bat script
