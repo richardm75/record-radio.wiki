@@ -2,7 +2,7 @@
 
 The pages in this wiki are,
 
-* About Internet Radio Streaming
+* [About Internet Radio Streaming](https://github.com/richardm75/record-radio/wiki/About-Internet-Radio-Streaming)
 * Stream Players
 * Discovering stream URLs
 * Protected Streams
