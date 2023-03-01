@@ -1,4 +1,4 @@
-## ffmpeg and audio streaming
+# ffmpeg and audio streaming
 
 The Rec-Radio scripts use ffmpeg. Versions of ffmpeg are compiled for Linux, Mac and Windows.
 
