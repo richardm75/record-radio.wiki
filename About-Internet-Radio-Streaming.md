@@ -15,7 +15,7 @@ Icecast and Shoutcast servers respond to streaming requests in slightly differen
 
 More recently broadcasters have been switching to pure HTTP(s) protocols such as HLS (HTTP Live Streaming) or MPEG-DASH (Dynamic Adaptive Streaming over HTTP). One example is the BBC in London where many of their stations are only available as HLS streams.
 
-HLS/DASH streams rely on a playlist, almost always in .m3u8 format. Stream data is split into a sequence of numbered blocks. The playlist contains a list of the next blocks to be downloaded into a player. When the player is nearing the end of it's current playlist, it requests an updated playlist from the server so that the audio will not be interrupted. All transfers, bothe playlists and blocks, are standard HTTP file fetches. Both methods allow for adaptive streaming rates, providing multiple playlists, each for a different rate.
+HLS/DASH streams rely on a playlist, almost always in .m3u8 format. Stream data is split into a sequence of numbered blocks. The playlist contains a list of the next blocks to be downloaded into a player. When the player is nearing the end of its current playlist, it requests an updated playlist from the server so that the audio will not be interrupted. All transfers, both playlists and blocks, are standard HTTP file fetches. Both methods allow for adaptive streaming rates, providing multiple playlists, each for a different rate.
 
 The Rec-Radio script uses ffmpeg to record streams. Luckily ffmpeg deals with both Icecast/Shoutcast and HLS/DASH stream types.
 
