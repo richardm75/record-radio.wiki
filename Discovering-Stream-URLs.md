@@ -27,6 +27,8 @@ Often we can discover URLs from the station website. But these web sites might p
 
 ### How to determine the HLS stream URL for a BBC station
 
+First, you may not need to do this at all. Instead, login to BBC Sounds on the BBC website. Most shows are available as podcasts. Select your show and subscribe to it. Past shows seem to be available to hear "on-demand" going back many weeks/months.
+
 - An HLS station URL always points to a .m3u8 file
 - A full station list is available at <http://www.radiofeeds.co.uk/other.asp>
 - This list contains links for different speed transmissions.
