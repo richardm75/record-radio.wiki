@@ -1,10 +1,10 @@
 # Discovering stream URLs
 
-There are several ways to discover a stream URL. It may be a direct URL or point to a playlist, Most of the time a play-list URL will end with one of these extensions: .pls, .m3u, .mp3 or .m3u8. But it might have no extension at all or in rare cases a different one. A stream address that ends with .pls or .m3u is almost always a playlist file. Check that it works and has an acceptable encoding type.
+There are several ways to discover a stream URL. It may be a direct URL or point to a playlist. Most of the time a playlist URL will end with one of these extensions: .pls, .m3u, .mp3 or .m3u8. But it might have no extension at all or in rare cases a different one. A stream address that ends with .pls or .m3u is almost always a playlist file. Check that it works and has an acceptable encoding type.
 
 For HLS/DASH stations you will always give the script a .m3u8 playlist.
 
-For Icecast/Shoutcast stations, you must provide a direct URL. If a station's web site only shows you a playlist, you will have to download it and extract the required direct URL. *Tip, If you download an m3u/pls style playlist file (right-click and "save target as") you can open the file in a text editor. Examples are shown above. The actual direct stream URL is in plain sight.*
+For Icecast/Shoutcast stations, you must provide a direct URL. If a station's web site only shows you a playlist, you will have to download it and extract the required direct URL. *Tip: if you download an m3u/pls style playlist file (right-click and "save target as") you can open the file in a text editor. Examples are shown above. The actual direct stream URL is in plain sight.*
 
 After discovering a new stream URL always test it and identify its characteristics. Open your favorite player, select `File - Play URL...`, paste in the URL, and click on Open or Play. If it plays, you have a good URL.
 
@@ -20,7 +20,7 @@ Often we can discover URLs from the station website. But these web sites might p
 
 ### Look at the station web site,
 
-1. If a station web site says **"click here**", or shows an **icon** to play a stream, hover the mouse over that and look at the browser status bar. If you see a stream URL, right click and select `copy link address`. The preferred icon is one that points to either "mp3" or "Winamp" (a lightning flash). Another useful icon is "iTunes".
+1. If a station web site says **"click here**" or shows an **icon** to play a stream, hover the mouse over that and look at the browser status bar. If you see a stream URL, right click and select `copy link address`. The preferred icon is one that points to either "mp3" or "Winamp" (a lightning flash). Another useful icon is "iTunes".
 2. Sometimes a web site has a help page called something like "*if you have trouble listening*" which will list the URLs or provide alternative icons/links.
 3. Sometimes a web site has a FAQ page which lists their stream URL(s).
 4. Also, in Help/FAQ look for any mention of "Internet Radios" which will require the same stream URL(s).
