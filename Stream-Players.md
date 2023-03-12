@@ -3,7 +3,7 @@
 There are many players that can play a URL, either a playlist or a direct URL. For example,
 
 - VLC, available on all platforms.
-- Foobar200 for Windows.
+- Foobar2000 for Windows.
 - mpv, mplayer, etc on Linux
 
 It is interesting when the player will also display information about the stream.
